@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Birthday Surprise — Aswin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scene">
+    <div id="topbar">
+      <div id="clock">11:59</div>
+    </div>
+
+    <!-- Sleeping characters -->
+    <div class="character" id="soumya">
+      <div class="face">🙂</div>
+      <div class="name">Soumya</div>
+      <div class="zzz">Zzz</div>
+      <div class="speech bubble" id="bubble-soumya"></div>
+    </div>
+
+    <div class="character" id="rajesh">
+      <div class="face">😴</div>
+      <div class="name">Rajesh</div>
+      <div class="zzz">Zzz</div>
+      <div class="speech bubble" id="bubble-rajesh"></div>
+    </div>
+
+    <!-- UFO -->
+    <div id="ufo" class="hide">
+      <div class="ufo-body">
+        <div class="glass"></div>
+      </div>
+      <div class="ufo-light"></div>
+    </div>
+
+    <!-- Travel labels -->
+    <div id="travel-label" class="hide"></div>
+
+    <!-- Scene frames -->
+    <div id="space-scene" class="hide">
+      <div class="stars"></div>
+    </div>
+
+    <!-- Aswin's house -->
+    <div id="house-scene" class="hide">
+      <div id="map-path"></div>
+      <div id="house">
+        <div id="roof"></div>
+        <div id="walls">
+          <div id="window">
+            <div id="aswin-bed">
+              <div id="aswin">😴</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Letter thrown -->
+    <div id="letter" class="hide">To: Aswin<br><span class="scroll-text">Open me</span></div>
+
+    <!-- Letter modal -->
+    <div id="letter-modal" class="hide">
+      <div id="ancient-letter">
+        <div class="scroll-header">📜</div>
+        <h1>HAPPY BIRTHDAY BUDDY</h1>
+        <p>From Soumya & Rajesh — With lots of love!</p>
+        <button id="close-letter">Close</button>
+      </div>
+      <div id="effects">
+        <div class="confetti"></div>
+        <div class="lanterns"></div>
+        <div class="fireworks"></div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div id="open-btn" class="hide">
+      <button id="open-letter-btn">Open the letter</button>
+    </div>
+
+    <div id="footer-credit">Made with ❤️ — ready for GitHub Pages</div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
